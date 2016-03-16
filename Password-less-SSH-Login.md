@@ -1,4 +1,5 @@
-Frequently accessing servers and typing in passwords all the time will be a hassle. Enter `ssh-keygen` and friends.
+Frequently accessing servers and typing in passwords all the time will be a
+hassle. Enter `ssh-keygen` and friends.
 
 ## Commands
 
@@ -11,12 +12,12 @@ ssh user@host           # Check if things worked
 ## Example
 
 ```
-not-marco@rinzwind-desktop:~$ ssh-keygen 
+not-marco@rinzwind-desktop:~$ ssh-keygen
 Generating public/private rsa key pair.
-Enter file in which to save the key (/home/not-marco/.ssh/id_rsa): 
+Enter file in which to save the key (/home/not-marco/.ssh/id_rsa):
 Created directory '/home/not-marco/.ssh'.
-Enter passphrase (empty for no passphrase): 
-Enter same passphrase again: 
+Enter passphrase (empty for no passphrase):
+Enter same passphrase again:
 Your identification has been saved in /home/not-marco/.ssh/id_rsa.
 Your public key has been saved in /home/not-marco/.ssh/id_rsa.pub.
 The key fingerprint is:
@@ -34,7 +35,7 @@ The key's randomart image is:
 |                 |
 +-----------------+
 not-marco@rinzwind-desktop:~$ ssh-copy-id not-marco@127.0.0.1
-not-marco@127.0.0.1's password: 
+not-marco@127.0.0.1's password:
 Now try logging into the machine, with "ssh 'not-marco@127.0.0.1'", and check in:
 
   ~/.ssh/authorized_keys
