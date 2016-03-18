@@ -4,6 +4,7 @@ Here are some things on GitHub I found to be useful or interesting.
 
 Within a issue, you can mention other issues with the syntax **user/repository#issueNumber**.
 
-## External Links
+## GitHub Guides or Related
 
 - [GitHub Secrets](https://github.com/blog/967-github-secrets)
+- [Mastering Issues](https://guides.github.com/features/issues/index.html)
