@@ -4,6 +4,12 @@ Here are notes and links I've found to be helpful and insightful.
 
 - http://vim.wikia.com/wiki/Vim_Tips_Wiki
 
+### Movement and Searching
+
+- [Search word cursor currently is on by using * and # to search next or previous, respectively][vimtip1]
+
+[vimtip1]: http://vim.wikia.com/wiki/VimTip1
+
 ### Textwidth
 
 - http://blog.ezyang.com/2010/03/vim-textwidth/
