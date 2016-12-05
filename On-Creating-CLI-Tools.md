@@ -1,0 +1,3 @@
+- http://docopt.org/
+- http://catb.org/esr/writings/taoup/html/ch11s06.html
+- http://stackoverflow.com/a/1188209/6873133
