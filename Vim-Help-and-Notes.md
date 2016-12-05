@@ -14,3 +14,7 @@ Here are notes and links I've found to be helpful and insightful.
 
 - http://blog.ezyang.com/2010/03/vim-textwidth/
 - http://vim.wikia.com/wiki/Highlight_long_lines
+
+### Tutorials
+
+- http://www.openvim.com/
