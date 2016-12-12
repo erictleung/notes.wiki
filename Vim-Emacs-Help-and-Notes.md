@@ -1,5 +1,7 @@
 Here are notes and links I've found to be helpful and insightful.
 
+## Vim
+
 ### Generally
 
 - http://vim.wikia.com/wiki/Vim_Tips_Wiki
@@ -18,3 +20,7 @@ Here are notes and links I've found to be helpful and insightful.
 ### Tutorials
 
 - http://www.openvim.com/
+
+## Emacs
+
+- http://blog.aaronbieber.com/2015/05/24/from-vim-to-emacs-in-fourteen-days.html
