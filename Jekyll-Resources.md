@@ -1,0 +1,2 @@
+- Pagination on a non-`index.html` page
+    - http://stackoverflow.com/a/21269593/6873133
