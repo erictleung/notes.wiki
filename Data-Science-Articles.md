@@ -1,0 +1,2 @@
+- Long list of various data science tools
+    - https://jeffersonheard.github.io/2017/01/being-a-data-scientist-my-experience-and-toolset/
