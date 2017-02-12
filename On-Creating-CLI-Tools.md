@@ -2,3 +2,5 @@
 - http://catb.org/esr/writings/taoup/html/ch11s06.html
 - http://stackoverflow.com/a/1188209/6873133
 - http://eng.localytics.com/exploring-cli-best-practices/
+- https://github.com/linuxfoundation/cii-best-practices-badge
+- https://bestpractices.coreinfrastructure.org
