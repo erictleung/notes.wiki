@@ -1,1 +1,2 @@
-http://stackoverflow.com/a/14622513/6873133
+- Change legend title http://stackoverflow.com/a/14622513/6873133
+- Missing fonts in Ubuntu/Linux Mint for ggplot2 http://askubuntu.com/a/657284
