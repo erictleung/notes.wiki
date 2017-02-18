@@ -7,3 +7,5 @@ conda remove -n yourenvname -all # Delete and remove environment
 ```
 
 Source: http://uoa-eresearch.github.io/eresearch-cookbook/recipe/2014/11/20/conda/
+
+Have multiple versions of Python in IPython notebook http://stackoverflow.com/a/30492913
