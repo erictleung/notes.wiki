@@ -15,3 +15,5 @@ Source: https://www.r-statistics.com/2013/03/updating-r-from-r-on-windows-using-
 ## macOS
 
 Source: http://stackoverflow.com/a/17625368/6873133
+
+Haven't tried yet: https://github.com/AndreaCirilloAC/updateR
