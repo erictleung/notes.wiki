@@ -5,3 +5,4 @@
 - https://github.com/linuxfoundation/cii-best-practices-badge
 - https://bestpractices.coreinfrastructure.org
 - "Ask HN: Good examples of interactive command-line user experience?" https://news.ycombinator.com/item?id=14401057
+- https://www.gnu.org/prep/standards/html_node/Command_002dLine-Interfaces.html#Command_002dLine-Interfaces
