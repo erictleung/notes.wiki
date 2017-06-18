@@ -1,1 +1,3 @@
 - [How to Design Programs](http://www.ccs.neu.edu/home/matthias/HtDP2e/index.html)
+- [Misc Math Books](http://people.math.gatech.edu/~cain/textbooks/onlinebooks.html)
+- [Data Science Books](http://www.kdnuggets.com/2017/04/10-free-must-read-books-machine-learning-data-science.html)
