@@ -24,3 +24,4 @@ Here are notes and links I've found to be helpful and insightful.
 ## Emacs
 
 - http://blog.aaronbieber.com/2015/05/24/from-vim-to-emacs-in-fourteen-days.html
+- http://cestlaz.github.io/stories/emacs
