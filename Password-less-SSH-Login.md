@@ -47,3 +47,4 @@ to make sure we haven't added extra keys that you weren't expecting.
 
 - [How can I set up password-less SSH login?](http://askubuntu.com/a/46935)
 - [SSH login without password](https://linuxconfig.org/passwordless-ssh)
+- [GitHub Help on SSH Keys](https://help.github.com/articles/connecting-to-github-with-ssh/)
