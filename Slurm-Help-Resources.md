@@ -8,3 +8,4 @@ Here is a list of great resources for learning to use slurm.
 - [UT Southwestern SLURM Page](https://portal.biohpc.swmed.edu/content/guides/slurm/)
 - [CSC IT SLURM Page](https://research.csc.fi/-/a)
 - [FAS Research Computing Convenient SLURM Commands](https://www.rc.fas.harvard.edu/resources/documentation/convenient-slurm-commands/)
+- [Advanced SLURM Usage](https://slurm.schedmd.com/slurm_ug_2011/Advanced_Usage_Tutorial.pdf)
