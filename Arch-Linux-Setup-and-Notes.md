@@ -2,6 +2,8 @@
 
 Official setup guide https://wiki.archlinux.org/index.php/Installation_guide
 
+Lots of help from https://lifehacker.com/5680453/build-a-killer-customized-arch-linux-installation-and-learn-all-about-linux-in-the-process
+
 Boot from live USB or CD/DVD, then the following command line commands
 
 ```
@@ -12,18 +14,21 @@ ping archlinux.org
 timedatectl set-ntp true
 
 # Partitioning hard drive using fdisk or cfdisk
-# Here we're using Masterboot Record (MBR) 
+# Here we're using Masterboot Record (MBR)
 # Arch Linux: https://wiki.archlinux.org/index.php/Partitioning
 # On using fdisk: https://www.howtogeek.com/106873/how-to-use-fdisk-to-manage-partitions-on-linux/
 # Swap space recommendations: https://www.cyberciti.biz/tips/linux-swap-space.html
 fdisk -l /dev/sda # List out partitions
-fdisk /dev/sda
+fdisk /dev/sda # Replace if appropriate
+# Delete all partitions, if you want to start off new
+# Change boot table type to DOS, not GPT for this setup
+# Make two partitions
 # +256M = 256 MB
 # +5G = 5 GB
 # t (Change partition type)
-#    BIOS boot (512MB)
-#    Linux swap (4GB)
-#    Linux filesystem (The Rest)
+#    Linux swap (4GB) # Change according to your RAM setup
+#    Linux (The Rest)
+# Make the Linux partition bootable, there should be a letter to turn that on while in fdisk 
 
 # Format partitions to ext4
 mkfs.ext4 /dev/sda1
@@ -41,7 +46,7 @@ swapon /dev/sda2
 pacstrap /mnt base base-devel
 
 # Generate fstab
-genfstab -U /mnt > /mnt/etc/fstab
+genfstab -U /mnt >> /mnt/etc/fstab
 
 # Change root into new system
 arch-chroot /mnt
@@ -55,4 +60,37 @@ locale-gen
 
 # Edit /etc/locale.conf with
 LANG=en_US.UTF-8
+
+# Edit package manager settings
+# Uncomment [multilib] if using 64-bit
+nano /etc/pacman.conf
+
+# Download changes
+pacman -Sy
+pacman -S vim # Install for easier editing instead of using nano
+
+# Make passwords
+passwd # Password for root
+useradd -m -G wheel johnjoe
+passwd johnjoe
+
+# Edit sudoers file
+# Uncomment the line with %wheel ALL=(ALL) All
+visudo
+
+# Install GRUB bootloader
+# Target flag is optional, usually.
+pacman -S grub-bios
+grub-install --target=i386-pc --recheck /dev/sda
+pacman -S os-prober # If dual booting
+grub-mkconfig -o /boot/grub/grub.cfg
+
+# Exit and reboot to Arch finally!
+exit
+umount /mnt
+reboot
+
+# When in Arch, you'll want to setup sound
+sudo pacman -S alsa-utils
+alsamixer
 ```
