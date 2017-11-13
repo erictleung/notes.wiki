@@ -93,4 +93,23 @@ reboot
 # When in Arch, you'll want to setup sound
 sudo pacman -S alsa-utils
 alsamixer
+
+# Install Xorg
+sudo pacman -S xorg-server xorg-xinit xterm
+
+# Install AUR package manager e.g. pacaur
+mkdir aur # Create directory for AUR packages temporarily
+cd aur
+git clone https://aur.archlinux.org/cower.git
+cd cower
+makepkg -si
+git clone https://aur.archlinux.org/
+
+# If issues occur...
+# Source: https://bbs.archlinux.org/viewtopic.php?pid=1493572#p1493572
+curl -L -O https://aur.archlinux.org/packages/co/cower/cower.tar.gz
+tar -zxvf cower.tar.gz 
+cd cower
+makepkg -s --skippgpcheck
+sudo pacman -U cower-*.pkg.tar.xz 
 ```
