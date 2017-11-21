@@ -6,7 +6,7 @@ Lots of help from https://lifehacker.com/5680453/build-a-killer-customized-arch-
 
 Boot from live USB or CD/DVD, then the following command line commands
 
-```
+```shell
 # Check internet
 ping archlinux.org
 
@@ -112,4 +112,11 @@ tar -zxvf cower.tar.gz
 cd cower
 makepkg -s --skippgpcheck
 sudo pacman -U cower-*.pkg.tar.xz 
+```
+
+## Extra Packages
+
+```shell
+# Needed for some development packages in R
+sudo pacman -S gcc-fortran
 ```
