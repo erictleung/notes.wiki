@@ -128,6 +128,10 @@ sudo pacman -S libreoffice-fresh
 
 # PDF viewer and annotator
 sudo pacman -S okular
+
+# Blue-light filter
+# Geolocation: http://www.geonames.org/
+sudo pacman -S redshift
 ```
 
 ## AUR Packages
