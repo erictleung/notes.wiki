@@ -119,6 +119,22 @@ sudo pacman -U cower-*.pkg.tar.xz
 ```shell
 # Needed for some development packages in R
 sudo pacman -S gcc-fortran
+
+# Needed for SSH key generation
+sudo pacman -S openssh
+
+# Office tools
+sudo pacman -S libreoffice-fresh
+
+# PDF viewer and annotator
+sudo pacman -S okular
+```
+
+## AUR Packages
+
+```shell
+# Zotero reference manager
+pacaur -S zotero
 ```
 
 ## Uninstall Packages
