@@ -120,3 +120,9 @@ sudo pacman -U cower-*.pkg.tar.xz
 # Needed for some development packages in R
 sudo pacman -S gcc-fortran
 ```
+
+## Uninstall Packages
+
+```shell
+sudo pacman -Rns package-name
+```
