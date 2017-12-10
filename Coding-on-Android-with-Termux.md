@@ -1,3 +1,3 @@
-http://www.makeuseof.com/tag/use-linux-command-line-android-termux/
-https://termux.com/ssh.html
-https://github.com/ncw/rclone/wiki/rclone-on-Android-with-Termux
+- Get started with Termux http://www.makeuseof.com/tag/use-linux-command-line-android-termux/
+- SSH with Termux https://termux.com/ssh.html
+- Installing rclone on Termux https://github.com/ncw/rclone/wiki/rclone-on-Android-with-Termux
