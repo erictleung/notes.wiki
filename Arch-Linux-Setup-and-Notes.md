@@ -1,8 +1,24 @@
-# Initial Setup
+# Introduction
+
+Here lie my notes on using and setting up Arch Linux.
+
+**Table of Contents**
+
+- [Terminology](#terminology)
+- [Initial Setup](#initial-setup)
+- [Extra Packages](#extra-packages)
+- [AUR Packages](#aur-packages)
+- [Uninstall Packages](#uninstall-packages)
+
+## Terminology
+
+- [Display manager](https://wiki.archlinux.org/index.php/display_manager) - the login manager that a user is greeted with after the boot process
+
+## Initial Setup
 
 Official setup guide https://wiki.archlinux.org/index.php/Installation_guide
 
-Lots of help from https://lifehacker.com/5680453/build-a-killer-customized-arch-linux-installation-and-learn-all-about-linux-in-the-process
+Lots of help from [this Lifehacker article](https://lifehacker.com/5680453/build-a-killer-customized-arch-linux-installation-and-learn-all-about-linux-in-the-process). However, this is also loosely based on [this cheatsheet](https://u.cubeupload.com/On0hJE.jpg). 
 
 Boot from live USB or CD/DVD, then the following command line commands
 
@@ -100,6 +116,11 @@ alsamixer
 # Install Xorg
 sudo pacman -S xorg-server xorg-xinit xterm
 
+# Install desktop environment and display manager
+sudo pacman -S xfce3 xfce4-goodies # For example
+sudo pacman -S lightdm-gtk-greeter
+systemctl enable lightdm.service # Enable LightDM display manager
+
 # Install AUR package manager e.g. pacaur
 mkdir aur # Create directory for AUR packages temporarily
 cd aur
@@ -122,7 +143,7 @@ sudo pacman -U cower-*.pkg.tar.xz
 ```shell
 # Needed for some development packages in R
 sudo pacman -S gcc-fortran
-
+AUR Packages
 # Needed for SSH key generation
 sudo pacman -S openssh
 
