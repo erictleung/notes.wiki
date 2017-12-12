@@ -38,8 +38,11 @@ mkfs.ext4 /dev/sda2
 lsblk -f
 
 # Turn on swap file
+# More: https://wiki.archlinux.org/index.php/Swap
 mkswap /dev/sda2
 swapon /dev/sda2
+swapon --show # Check swap configuration correct
+cat /etc/fstab # See addition of partition to file system as swap
 
 # Install base packages
 # Creates home,bin,boot,dev,etc,lib,lib64,...
