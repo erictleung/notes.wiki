@@ -156,6 +156,10 @@ sudo pacman -S okular
 # Blue-light filter
 # Geolocation: http://www.geonames.org/
 sudo pacman -S redshift
+
+# LaTeX
+# source: https://techknight.eu/2015/09/30/setup-latex-environment-linux-manjaro-pacman/
+sudo pacman -S texlive-most
 ```
 
 ## AUR Packages
