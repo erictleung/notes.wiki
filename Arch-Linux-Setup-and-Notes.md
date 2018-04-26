@@ -160,6 +160,10 @@ sudo pacman -S redshift
 # LaTeX
 # source: https://techknight.eu/2015/09/30/setup-latex-environment-linux-manjaro-pacman/
 sudo pacman -S texlive-most
+
+# udiskie for automounter for removeable media
+sudo pacman -S udisks2
+sudo pacman -S udiskie
 ```
 
 ## AUR Packages
