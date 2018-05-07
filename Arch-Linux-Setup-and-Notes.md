@@ -20,6 +20,8 @@ Official setup guide https://wiki.archlinux.org/index.php/Installation_guide
 
 Lots of help from [this Lifehacker article](https://lifehacker.com/5680453/build-a-killer-customized-arch-linux-installation-and-learn-all-about-linux-in-the-process). However, this is also loosely based on [this cheatsheet](https://u.cubeupload.com/On0hJE.jpg). 
 
+Edit: Other renditions of Arch Linux setup http://ticki.github.io/blog/setting-up-archlinux-on-a-lenovo-yoga/
+
 Boot from live USB or CD/DVD, then the following command line commands
 
 ```shell
