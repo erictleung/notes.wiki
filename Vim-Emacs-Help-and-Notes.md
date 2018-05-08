@@ -25,3 +25,4 @@ Here are notes and links I've found to be helpful and insightful.
 
 - http://blog.aaronbieber.com/2015/05/24/from-vim-to-emacs-in-fourteen-days.html
 - http://cestlaz.github.io/stories/emacs
+- http://cse.unl.edu/~choueiry/S08-476-876/Documents/emacs_ref.html
