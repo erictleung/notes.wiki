@@ -9,6 +9,7 @@ Here lie my notes on using and setting up Arch Linux.
 - [Extra Packages](#extra-packages)
 - [AUR Packages](#aur-packages)
 - [Uninstall Packages](#uninstall-packages)
+- [Misc](#misc)
 
 ## Terminology
 
@@ -179,4 +180,12 @@ pacaur -S zotero
 
 ```shell
 sudo pacman -Rns package-name
+```
+
+## Misc
+
+```
+# Remove unused packages (orphans)
+# https://wiki.archlinux.org/index.php/Pacman/Tips_and_tricks#Removing_unused_packages_.28orphans.29
+pacman -Rns $(pacman -Qtdq)
 ```
