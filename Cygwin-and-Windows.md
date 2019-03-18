@@ -23,3 +23,9 @@ And [official help](https://www.cygwin.com/faq.html#faq.using.fixing-fork-failur
 Search for the program `msconfig` to configure the startup programs.
 
 More: https://kb.wisc.edu/page.php?id=1868
+
+## Clean Up Files
+
+Search and use `cleanmgr` to clean up unused and archived data to clean up some disk space.
+
+More: https://support.microsoft.com/en-us/help/253597/automating-disk-cleanup-tool-in-windows
