@@ -17,3 +17,9 @@ Close Cygwin and then run `setup-x86.exe`.
 See
 [here](http://cygwin.1069669.n5.nabble.com/Doing-vfork-resource-temporarily-unavailable-td118332.html).
 And [official help](https://www.cygwin.com/faq.html#faq.using.fixing-fork-failures)
+
+## Configure Startup Programs
+
+Search for the program `msconfig` to configure the startup programs.
+
+More: https://kb.wisc.edu/page.php?id=1868
