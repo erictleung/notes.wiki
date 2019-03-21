@@ -5,6 +5,7 @@ Here are notes and links I've found to be helpful and insightful.
 ### Generally
 
 - http://vim.wikia.com/wiki/Vim_Tips_Wiki
+- https://mkaz.blog/code/working-with-vim/ Advanced vim
 
 ### Movement and Searching
 
