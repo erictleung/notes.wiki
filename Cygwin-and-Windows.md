@@ -34,4 +34,7 @@ More: https://support.microsoft.com/en-us/help/253597/automating-disk-cleanup-to
 
 Sometimes in Windows, if another program is taking over a file that you're interested in, you can't edit it. So here are some tools to help with that.
 
-More: https://superuser.com/questions/117902/find-out-which-process-is-locking-a-file-or-folder-in-windows#643312
+More:
+
+- https://superuser.com/questions/117902/find-out-which-process-is-locking-a-file-or-folder-in-windows#643312
+- https://superuser.com/questions/2937/how-do-i-delete-a-folder-thats-in-use#774290
