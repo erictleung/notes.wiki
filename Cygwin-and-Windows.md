@@ -29,3 +29,9 @@ More: https://kb.wisc.edu/page.php?id=1868
 Search and use `cleanmgr` to clean up unused and archived data to clean up some disk space.
 
 More: https://support.microsoft.com/en-us/help/253597/automating-disk-cleanup-tool-in-windows
+
+## Locating Blocking Programs
+
+Sometimes in Windows, if another program is taking over a file that you're interested in, you can't edit it. So here are some tools to help with that.
+
+More: https://superuser.com/questions/117902/find-out-which-process-is-locking-a-file-or-folder-in-windows#643312
