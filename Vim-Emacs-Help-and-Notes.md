@@ -27,3 +27,5 @@ Here are notes and links I've found to be helpful and insightful.
 - http://blog.aaronbieber.com/2015/05/24/from-vim-to-emacs-in-fourteen-days.html
 - http://cestlaz.github.io/stories/emacs
 - http://cse.unl.edu/~choueiry/S08-476-876/Documents/emacs_ref.html
+- Emacs for Data Science (2016) https://ahsanijaz.github.io/2016-09-20-Emacs/
+- Using R with Emacs and ESS - A Multifunctional Environment (2018) https://lucidmanager.org/using-r-with-emacs/
