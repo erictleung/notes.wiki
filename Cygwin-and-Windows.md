@@ -38,3 +38,9 @@ More:
 
 - https://superuser.com/questions/117902/find-out-which-process-is-locking-a-file-or-folder-in-windows#643312
 - https://superuser.com/questions/2937/how-do-i-delete-a-folder-thats-in-use#774290
+
+## Windows Directory Statistics
+
+Amazing tool for disk usage statistics viewer and cleanup tool for Windows
+
+https://windirstat.net/
