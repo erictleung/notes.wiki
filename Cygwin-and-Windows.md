@@ -6,6 +6,7 @@
 - [Clean Up Files](#clean-up-files)
 - [Locating Blocking Programs](#locating-blocking-programs)
 - [Windows Directory Statistics](#windows-directory-statistics)
+- [Hovering Browser Window](#hovering-browser-window)
 
 ## The `top` command
 
@@ -53,3 +54,10 @@ More:
 Amazing tool for disk usage statistics viewer and cleanup tool for Windows
 
 https://windirstat.net/
+
+
+## Hovering Browser Window
+
+A real-time always-on-top “replica” of a window of your choice, for Windows Vista, 7, 8, or 10.
+
+https://github.com/LorenzCK/OnTopReplica
