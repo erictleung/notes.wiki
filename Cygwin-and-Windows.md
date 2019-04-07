@@ -1,3 +1,12 @@
+**Contents**
+
+- [The `top` command](#the-top-command)
+- [vfork Resources](#vfork-resources)
+- [Configure Startup Programs](#configure-startup-programs)
+- [Clean Up Files](#clean-up-files)
+- [Locating Blocking Programs](#locating-blocking-programs)
+- [Windows Directory Statistics](#windows-directory-statistics)
+
 ## The `top` command
 
 Download the `procps-ng` package to get the `top` utility.
