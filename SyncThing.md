@@ -1,2 +1,0 @@
-- [Quickly find Syncthing conflicts and resolve them with ediff](https://www.reddit.com/r/emacs/comments/bqqqra/quickly_find_syncthing_conflicts_and_resolve_them/)
-- [How to Install and use Syncthing on Ubuntu 18.04](https://computingforgeeks.com/how-to-install-and-use-syncthing-on-ubuntu-18-04/)
