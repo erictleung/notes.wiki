@@ -43,8 +43,25 @@ Now try logging into the machine, with "ssh 'not-marco@127.0.0.1'", and check in
 to make sure we haven't added extra keys that you weren't expecting.
 ```
 
+## Nickname for server
+
+Create file `~/.ssh/config` with something similar.
+
+```
+Host turk
+  User root
+  HostName ec2-67-202-21-122.compute-1.amazonaws.com
+```
+
+so then to SSH into this server, you'll only need to do the following
+
+```
+ssh turk
+```
+
 ## Sources
 
 - [How can I set up password-less SSH login?](http://askubuntu.com/a/46935)
 - [SSH login without password](https://linuxconfig.org/passwordless-ssh)
 - [GitHub Help on SSH Keys](https://help.github.com/articles/connecting-to-github-with-ssh/)
+- [Creating remote serve nicknames](https://www.saltycrane.com/blog/2008/11/creating-remote-server-nicknames-sshconfig/)
